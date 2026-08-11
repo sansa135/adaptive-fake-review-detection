@@ -19,7 +19,7 @@ that keeps learning as reviewer behavior evolves ("adaptive").
 1. **Behavioral feature engineering** — per-reviewer and per-review features
    computed from raw review logs (no reliance on review text alone).
 2. **Adaptive / online learning** — the classifier is trained incrementally,
-   one batch (or one review) at a time, using River's online models, so it
+   one batch (or one review) at a time, using River's online models, so it    
    can be re-deployed as a streaming detector and keeps improving as new
    labeled data arrives.
 3. **Concept-drift detection** — an ADWIN drift detector watches the model's

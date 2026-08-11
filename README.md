@@ -5,7 +5,7 @@ modeling **reviewer behavior** rather than only review text, and that
 **adapts over time** to new fraud patterns using online / incremental
 learning with concept-drift detection.
 
-## Why behavioral analysis?
+## Why behavioral analysis ?
 
 Fake review text can be paraphrased or AI-generated to evade text
 classifiers, but the *behavior* of a fraudulent reviewer is much harder to
